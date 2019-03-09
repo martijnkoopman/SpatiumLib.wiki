@@ -1,4 +1,4 @@
-Welcome to the SpatiumLib wiki. Here you'll find code examples.
+Welcome to the SpatiumLib wiki. Here you'll find a collection of code examples.
 
 # Examples
 * [Working with matrices](Working-with-matrices)
