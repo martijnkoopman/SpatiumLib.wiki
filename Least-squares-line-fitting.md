@@ -16,6 +16,9 @@ X Y
 
 # Code
 ```
+#include <spatium/Matrix.h>
+#include <spatium/Vector.h>
+
 // Create matrix with variables of line equation
 spatium::Matrix A = {
   {  2, 1 },
