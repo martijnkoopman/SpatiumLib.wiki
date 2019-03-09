@@ -2,8 +2,13 @@ Include required for matrices:
 ```
 #include <spatium/Matrix.h>
 ```
-
 # Construct a matrix
+The examples below construct the following 2-by-3 matrix:
+```
+1 2 3
+4 5 6
+```
+
 **Method 1: Explicitly by constructor**
 ```
 spatium::Matrix m(2, 3);
@@ -13,12 +18,12 @@ m(1,0) = 4; m(1,1) = 5; m(1,2) = 6;
 
 **Method2: Constructor with initalizer list**
 ```
-spatium::Matrix m({{1, 2}, {3, 4});
+spatium::Matrix m({{1, 2, 3}, {4, 5, 6}});
 ```
 
 **Method 3: Implicitly via initalizer list and assignment**
 ```
-spatium::Matrix m = {{1, 2}, {3, 4}};
+spatium::Matrix m = {{1, 2, 3}, {4, 5, 6}};
 ```
 # Implicit conversion
 ```
