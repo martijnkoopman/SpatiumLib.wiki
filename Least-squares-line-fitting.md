@@ -43,3 +43,5 @@ double yIntercept = c(1);
 slope = -0.48
 yIntercept = 20.62
 ```
+
+Example from: https://ltcconline.net/greenl/courses/203/MatrixOnVectors/leastSquares.htm
