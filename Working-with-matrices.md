@@ -7,12 +7,8 @@ Include required for matrices:
 **Method 1: Explicitly by constructor**
 ```
 spatium::Matrix m(2, 3);
-m(0,0) = 1;
-m(0,1) = 2;
-m(0,2) = 3;
-m(1,0) = 4;
-m(1,1) = 5;
-m(1,2) = 6;
+m(0,0) = 1; m(0,1) = 2; m(0,2) = 3;
+m(1,0) = 4; m(1,1) = 5; m(1,2) = 6;
 ```
 
 **Method2: Constructor with initalizer list**
@@ -26,17 +22,17 @@ spatium::Matrix m = {{1, 2}, {3, 4}};
 ```
 # Implicit conversion
 ```
-spatium::Matrix matrix(4, 1);
-matrix(0,0) = 1;
-matrix(1,0) = 2;
-matrix(2,0) = 3;
+spatium::Matrix m(4, 1);
+m(0,0) = 1;
+m(1,0) = 2;
+m(2,0) = 3;
 
-spatium::Vector3 vector = matrix;
+spatium::Vector3 v = m;
 ```
 # Exception handling
-A std::out_of_bounds exception can be thrown in many situations.
+Several functions of class Matrix can throw std::out_of_bounds exception.
 
-**Exception: accessing index out of bounds**
+**Exception: accessing element with index out of bounds**
 ```
 spatium::Matrix matrix = {
   {3  , 3.2, 3},
@@ -52,7 +48,13 @@ catch(std::out_of_range e)
 }
 ```
 
-Exception: Matrix has no inverse
+**Exception: Multiplying two incompatible matrices**
+Number of columns in first matrix must be equal to number of rows in second matrix.
+```
+abc
+```
+
+**Exception: Matrix has no inverse**
 ```
 try {
   Matrix inv = matrix.inverse();
