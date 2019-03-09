@@ -1,6 +1,4 @@
-Welcome to the SpatiumLib wiki!
-
-Here you can find code examples for using SpatiumLib.
+Welcome to the SpatiumLib wiki. Here you'll find code examples.
 
 # Examples
-* [Working with matrices](Working with matrices)
+* [Working with matrices](Working_with_matrices)
