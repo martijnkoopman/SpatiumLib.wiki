@@ -16,7 +16,7 @@ X Y
 
 # Code
 ```
-// Create matrix with coefficients of line equation
+// Create matrix with variables of line equation
 spatium::Matrix A = {
   {  2, 1 },
   {  6, 1 },
@@ -31,11 +31,12 @@ spatium::Vector b = { 20, 18, 10, 6, 2 };
 // Least squares
 Vector c = (A.transposed() * A).inverse() * A.transposed() * b;
 
+// Extract coefficients of line equation
 double slope = c(0);
 double yIntercept = c(1);
 ```
 **Result:**
 ```
-Slope = -0.48
+slope = -0.48
 yIntercept = 20.62
 ```
