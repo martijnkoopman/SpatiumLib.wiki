@@ -1,5 +1,5 @@
 # Examples
-* Matrices and vectors
+* Matrices & vectors
 * Images
 * 3D rendering
     * Wireframe rendering
