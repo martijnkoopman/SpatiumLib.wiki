@@ -34,14 +34,64 @@ m(2,0) = 3;
 
 spatium::Vector3 v = m;
 ```
+
+# Mathematical operations
+```
+spatium::Matrix m1 = {
+  { 1, 2, 3 }, 
+  { 4, 5, 6}
+};
+```
+**Transpose**
+```
+spatium::Matrix m2 = m1.transposed();
+```
+Result:
+```
+1 4
+2 5
+3 6
+```
+**Multiply**
+```
+spatium::Matrix m3 = m1 * m2;
+```
+Result:
+```
+14 32 
+32 77
+```
+**Multiply by scalar**
+```
+spatium::Matrix m4 = m3 * 2;
+```
+Result:
+```
+28 64 
+64 154
+```
+**Calculate inverse**
+```
+spatium::Matrix m5 = {
+  {3  , 3.2},
+  {3.5, 3.6}
+};
+
+Matrix m6 = m5.inverse();
+```
+Result:
+```
+-9   8
+8.75 -7.5
+```
 # Exception handling
 Several functions of class Matrix can throw `std::out_of_bounds` exception. These are:
 * `determinant()` - If matrix is not square
-* `inverse()` - If matrix is not square or is singular
-* `operator(row, col)()` - Access element by index - Index out of bounds
-* `operator+()` - Add matrices - Dimensions mismatch
-* `operator+()` - Subtract matrices - Dimensions mismatch
-* `operator*()` - Multiply matrices - Column count mismatch with row count of other matrix
+* `inverse()` - If matrix is not square or it is singular
+* `operator()(int, int)` - Access element by index - Index out of bounds
+* `operator+(Matrix)` - Add matrices - Dimensions mismatch
+* `operator+(Matrix)` - Subtract matrices - Dimensions mismatch
+* `operator*(Matrix)` - Multiply matrices - Column count mismatch with row count of other matrix
 
 **Exception: Accessing element by index**
 ```
