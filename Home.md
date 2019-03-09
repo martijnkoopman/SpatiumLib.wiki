@@ -8,6 +8,8 @@ Welcome to the SpatiumLib wiki. Here you'll find code examples.
 * 2D drawing
     * [Drawing primitives (lines, circles, rectangles)](Drawing-primitives)
     * [Drawing Bezier curves](Drawing-curves)
-* Statistics
+* Miscellaneous math
     * [Calculate mean, standard deviation, variance and covariance](Calculate-mean)
-    * [Calculate eigenvectors 2D and 3D](Calulcate-eigenvectors)
+    * [Solve system of linear equations](Solve-system-of-linear-equations)
+    * [Least squares line fitting](Least-squares-line-fitting)
+    * [Calculate eigenvectors of a point set](Eigenvectors-of-point-set)
