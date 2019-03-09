@@ -35,9 +35,15 @@ m(2,0) = 3;
 spatium::Vector3 v = m;
 ```
 # Exception handling
-Several functions of class Matrix can throw std::out_of_bounds exception.
+Several functions of class Matrix can throw `std::out_of_bounds` exception. These are:
+* `determinant()` - If matrix is not square
+* `inverse()` - If matrix is not square or is singular
+* `operator(row, col)()` - Access element by index - Index out of bounds
+* `operator+()` - Add matrices - Dimensions mismatch
+* `operator+()` - Subtract matrices - Dimensions mismatch
+* `operator*()` - Multiply matrices - Column count mismatch with row count of other matrix
 
-**Exception: accessing element with index out of bounds**
+**Exception: Accessing element by index**
 ```
 spatium::Matrix matrix = {
   {3  , 3.2, 3},
@@ -50,22 +56,5 @@ try {
 catch(std::out_of_range e)
 {
   // Column range is 0 - 2 (3 is out of bounds)
-}
-```
-
-**Exception: Multiplying two incompatible matrices**
-Number of columns in first matrix must be equal to number of rows in second matrix.
-```
-abc
-```
-
-**Exception: Matrix has no inverse**
-```
-try {
-  Matrix inv = matrix.inverse();
-}
-catch(std::out_of_range e)
-{
-  // Matrix has no inverse
 }
 ```
