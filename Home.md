@@ -11,11 +11,11 @@ Welcome to the SpatiumLib wiki. Here you'll find a collection of code examples.
         * Shaded rendering
 * 2D drawing
     * [Drawing primitives (lines, circles, rectangles)](Drawing-primitives)
-    * [Drawing Bezier curves](Drawing-curves)
+    * Drawing Bezier curves
 * Geographic
-    * [Spherical to Cartesian coordinates conversion]()
+    * Spherical to Cartesian coordinates conversion
 * Miscellaneous math
-    * [Calculate mean, standard deviation, variance and covariance](Calculate-mean)
+    * [Calculate mean, standard deviation, variance and covariance](Calculate-mean-std-variance-covariance)
     * [Solve system of linear equations](Solve-system-of-linear-equations)
     * [Least squares line fitting](Least-squares-line-fitting)
     * [Calculate eigenvectors of a point set](Eigenvectors-of-point-set)
