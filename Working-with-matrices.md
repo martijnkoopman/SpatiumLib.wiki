@@ -1,9 +1,9 @@
-Include required for matrices:
+Required include for matrices:
 ```
 #include <spatium/Matrix.h>
 ```
 # Construct a matrix
-The examples below construct the following 2-by-3 matrix:
+The code below constructs the following 2-by-3 matrix:
 ```
 1 2 3
 4 5 6
@@ -36,6 +36,7 @@ spatium::Vector3 v = m;
 ```
 
 # Mathematical operations
+Construct the matrix:
 ```
 spatium::Matrix m1 = {
   { 1, 2, 3 }, 
@@ -53,6 +54,8 @@ Result:
 3 6
 ```
 **Multiply**
+
+Multiply by another matrix:
 ```
 spatium::Matrix m3 = m1 * m2;
 ```
@@ -62,6 +65,8 @@ Result:
 32 77
 ```
 **Multiply by scalar**
+
+Multiply by scalar `2`:
 ```
 spatium::Matrix m4 = m3 * 2;
 ```
@@ -96,8 +101,8 @@ Several functions of class Matrix can throw `std::out_of_bounds` exception. Thes
 **Exception: Accessing element by index**
 ```
 spatium::Matrix matrix = {
-  {3  , 3.2, 3},
-  {3.5, 3.6, 3}
+  { 1, 2, 3 },
+  { 4, 5, 6 }
 };
 
 try {
