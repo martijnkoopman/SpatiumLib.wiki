@@ -1,4 +1,4 @@
-Welcome to the SpatiumLib wiki. Here you'll find a collection of code examples.
+Welcome to the SpatiumLib wiki. Here you'll find code examples.
 
 # Examples
 * Basics
