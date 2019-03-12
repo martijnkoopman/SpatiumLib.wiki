@@ -15,7 +15,7 @@ Welcome to the SpatiumLib wiki. Here you'll find a collection of code examples.
 * Geographic
     * Spherical to Cartesian coordinates conversion
 * Miscellaneous math
-    * [Calculate mean, standard deviation, variance and covariance](Calculate-mean-std-variance-covariance)
+    * [Calculate mean, standard deviation, variance and covariance](Calculate-mean,-standard-deviation,-variance-and-covariance)
     * [Solve system of linear equations](Solve-system-of-linear-equations)
     * [Least squares line fitting](Least-squares-line-fitting)
     * [Calculate eigenvectors of a point set](Eigenvectors-of-point-set)
