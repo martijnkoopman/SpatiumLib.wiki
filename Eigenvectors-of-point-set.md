@@ -21,6 +21,19 @@ std::vector<double> eigvec1(2), eigvec2(2);
 stats::eigenvector2(covMatrix, eigval1, eigvec1); // 1.35, -2.07733
 stats::eigenvector2(covMatrix, eigval2, eigvec2); // 1.35, 0.877329
 ```
+You may want to normalize and flip the vectors. The flipped vectors are also valid solutions.
+```cpp
+#include <spatium/geom2d.h>
+
+// Construct 2D vectors
+geom2d::Vector2 vec1(eigvec1);
+geom2d::Vector2 vec2(eigvec2);
+
+// Normalize vectors
+vec1.normalize(); // 0.544914, -0.838492
+vec2.normalize(); // 0.838492, 0.544914
+```
+Note that both vectors are orthogonal. We can also validate this via the dot product. ```vec1.dot(vec2) == 0``` The dot product of two orthogonal vectors is (close to) zero.
 
 **Matlab/Octave**
 ```Python
