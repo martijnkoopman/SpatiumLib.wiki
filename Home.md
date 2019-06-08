@@ -14,6 +14,9 @@ Welcome to the SpatiumLib wiki. Here you'll find code examples.
     * Drawing Bezier curves
 * Geographic
     * Spherical to Cartesian coordinates conversion
+* (Spatial) data structures
+    * [Constructing a tree](Constructing-a-tree)
+    * [Point search with a quadtree](Point-search-with-a-quadtree)
 * Miscellaneous math
     * [Calculate mean, standard deviation, variance and covariance](Calculate-mean,-standard-deviation,-variance-and-covariance)
     * [Solve system of linear equations](Solve-system-of-linear-equations)
