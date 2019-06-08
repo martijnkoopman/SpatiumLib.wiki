@@ -4,6 +4,7 @@ Welcome to the SpatiumLib wiki. Here you'll find code examples.
 * Basics
     * [Working with matrices](Working-with-matrices)
     * [Working with images](Working-with-images)
+    * [Working with trees](Working-with-trees)
 * 3D graphics
     * Transformations
     * Rendering
@@ -14,8 +15,7 @@ Welcome to the SpatiumLib wiki. Here you'll find code examples.
     * Drawing Bezier curves
 * Geographic
     * Spherical to Cartesian coordinates conversion
-* (Spatial) data structures
-    * [Constructing a tree](Constructing-a-tree)
+* Spatial data structures
     * [Point search with a quadtree](Point-search-with-a-quadtree)
 * Miscellaneous math
     * [Calculate mean, standard deviation, variance and covariance](Calculate-mean,-standard-deviation,-variance-and-covariance)
