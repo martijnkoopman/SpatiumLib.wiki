@@ -7,6 +7,23 @@ The tree is then traversed in depth-first order.
 **Involved classes:** `Tree` `TreeNode` `TreeIterator`
 
 # Constructig the tree
+**Tree**
+```
+                0-0
+                0-1
+                0-2
+        0 ----- 0-3
+        1
+root -- 2       
+        3 ----- 3-0
+                3-1
+                3-2
+                3-3 --- 3-3-0 
+                        3-3-1
+                        3-3-2
+                        3-3-3
+```
+**C++**
 ```cpp
 #include <spatium/Tree.h>
 
