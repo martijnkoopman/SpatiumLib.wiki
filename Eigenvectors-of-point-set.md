@@ -2,6 +2,8 @@ Given a set of points in 2D space. Find the vector that is parallel to the direc
 
 10 input points: `(1,1), (6,4), (3,2), (4,3), (4,2), (2,2), (5,3), (3,3), (2,1), (5,4)`
 
+![Eigenvectors](https://github.com/martijnkoopman/SpatiumLib/raw/master/docs/img/eigenvectors.png)
+
 **C++**
 ```cpp
 #include <spatium/stats.h>
