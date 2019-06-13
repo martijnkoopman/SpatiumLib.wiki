@@ -22,7 +22,16 @@ These are simple file formats. The first 3 are widely accepted and can be create
 
 ## Reading images
 
-TODO
+```cpp
+#include <spatium/Image.h>
+#include <spatium/ImageIO.h>
+
+// Create an empty RGBA image
+spatium::Image<unsigned char, 4> imageRgba();
+
+// Read from PAM file
+//bool success = spatium::ImageIO::readRgbaImageFromPam("rgba_image.pam", imageRgba)); // NOT YET IMPLEMENTED
+```
 
 ## Writing images
 
@@ -34,5 +43,5 @@ TODO
 spatium::Image<unsigned char, 4> imageRgba(640, 480);
 
 // Write to PAM file
-spatium::ImageIO::writeRgbImageAsPam(imageRgba, "rgba_image.pam"));
+bool success = spatium::ImageIO::writeRgbaImageAsPam(imageRgba, "rgba_image.pam"));
 ```
