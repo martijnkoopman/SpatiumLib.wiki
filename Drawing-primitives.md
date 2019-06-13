@@ -7,7 +7,6 @@ Supported primitives:
 * Line
 * Circle
 * Rectangle
-* Bezier curve
 
 **Line**
 
