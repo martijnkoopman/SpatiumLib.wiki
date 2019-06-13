@@ -8,7 +8,9 @@ Given a set of points in 2D space. Find the vector that is parallel to the direc
 ```cpp
 #include <spatium/stats.h>
 
-// Construct matrix
+using namespace spatium;
+
+// Construct matrix (10 rows, 2 columns)
 Matrix m({ {1,1}, {6,4}, {3,2}, {4,3}, {4,2}, {2,2}, {5,3}, {3,3}, {2,1}, {5,4} });
 
 // Compute covariance matrix
@@ -35,9 +37,9 @@ geom2d::Vector2 vec2(eigvec2);
 vec1.normalize(); // 0.544914, -0.838492
 vec2.normalize(); // 0.838492, 0.544914
 ```
-Note that both vectors are orthogonal. We can also validate this via the dot product. ```vec1.dot(vec2) == 0``` The dot product of two orthogonal vectors is (close to) zero.
+Note that both vectors are orthogonal. We can validate this via the dot product. ```vec1.dot(vec2) == 0``` The dot product of two normalized orthogonal vectors is (close to) zero.
 
-**Matlab/Octave**
+**MATLAB/Octave equivalent**
 ```Python
 x = [1, 6, 3, 4, 4, 2, 5, 3, 2, 5]
 y = [1, 4, 2, 3, 2, 2, 3, 3, 1, 4]
