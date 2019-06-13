@@ -6,7 +6,7 @@ The tree is afterwards traversed in depth-first order.
 
 **Involved classes:** `Tree` `TreeNode` `TreeIterator`
 
-# Constructig the tree
+# Constructing the tree
 **Tree**
 ```
                 0-0
