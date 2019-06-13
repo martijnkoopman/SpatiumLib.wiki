@@ -26,6 +26,9 @@ root -- 2
 **C++**
 ```cpp
 #include <spatium/Tree.h>
+#include <string> // std::string
+
+using namespace spatium;
 
 idx::Tree<std::string> tree("root");
 std::shared_ptr<idx::TreeNode<std::string>> root = tree.root();
