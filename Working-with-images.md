@@ -19,3 +19,20 @@ These are simple file formats. The first 3 are widely accepted and can be create
 | Grayscale + alpha |  |  |  | X |
 | RGB |  |  | X | X |
 | RGB + alpha |  |  |  | X |
+
+## Reading images
+
+TODO
+
+## Writing images
+
+```cpp
+#include <spatium/Image.h>
+#include <spatium/ImageIO.h>
+
+// Create an empty RGBA image
+spatium::Image<unsigned char, 4> imageRgba(640, 480);
+
+// Write to PAM file
+spatium::ImageIO::writeRgbImageAsPam(imageRgba, "rgba_image.pam"));
+```
