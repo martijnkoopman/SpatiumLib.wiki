@@ -1,5 +1,7 @@
 Fit a line through a set of points while minimizing the sum of the squares of the residuals.
 
+![Graph](https://ltcconline.net/greenl/courses/203/MatrixOnVectors/leastS10.gif)
+
 The line is defined by equation: `y = ax + b`
 
 We wish to calculate `a` (slope) and `b` (y-intercept).
