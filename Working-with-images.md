@@ -1,5 +1,26 @@
-
+Required include for images:
+```cpp
+#include <spatium/Image.h>
+```
+# Constructing an image
+**Grayscale (1x 8-bit channel)**
+```cpp
+spatium::Image<unsigned char, 1> grayImage(640, 480);
+```
+**RGB (3x 8-bit channel)**
+```cpp
+spatium::Image<unsigned char, 3> rgbImage(640, 480);
+```
+**RGBA (4x 8-bit channel)**
+```cpp
+spatium::Image<unsigned char, 4> rgbaImage(640, 480);
+```
 # Reading and writing image files
+Required include for reading and writing:
+```cpp
+#include <spatium/ImageIO.h>
+```
+
 ## Image file formats
 The following image file formats are supported:
 
