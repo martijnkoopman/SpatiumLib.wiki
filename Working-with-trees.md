@@ -2,7 +2,7 @@
 
 This example constructs a tree of strings. This tree is identical to that of example [Point search with a quadtree](https://github.com/martijnkoopman/SpatiumLib/wiki/Point-search-with-a-quadtree).
 
-The tree is then traversed in depth-first order.
+The tree is afterwards traversed in depth-first order.
 
 **Involved classes:** `Tree` `TreeNode` `TreeIterator`
 
