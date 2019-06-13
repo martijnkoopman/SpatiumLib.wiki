@@ -19,6 +19,6 @@ Welcome to the SpatiumLib wiki. Here you'll find code examples.
     * [Point search with a quadtree](Point-search-with-a-quadtree)
 * Miscellaneous math
     * [Calculate mean, standard deviation, variance and covariance](Calculate-mean,-standard-deviation,-variance-and-covariance)
-    * [Solve system of linear equations](Solve-system-of-linear-equations)
+    * Solve system of linear equations
     * [Least squares line fitting](Least-squares-line-fitting)
     * [Calculate eigenvectors of a point set](Eigenvectors-of-point-set)
