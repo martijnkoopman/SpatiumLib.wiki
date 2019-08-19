@@ -1,5 +1,5 @@
-Note: this example is soon obsolete. Many changes planned for `gfx3d`.
- 
+Render a wireframe cube to an image. 
+
 **C++**
 ```cpp
 #include <spatium/gfx3d.h>
